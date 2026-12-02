@@ -1,0 +1,37 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Nergan/let-fish-love-mod/issues"
+
+[[mods]]
+modId = "letfishlove"
+version = "${version}"
+displayName = "Let Fish Love"
+authors = "Uraneptus, Nergan"
+displayURL = "https://github.com/Uraneptus/LetFishLove"
+logoFile = "letfishlove_icon.png"
+credits = "Assets and idea by toomanykitkats. Original mod by Uraneptus."
+description = '''
+Vanilla fish can be fed, fall in love, and lay roe. A NeoForge 1.21.1 port of Let Fish Love by Uraneptus.
+'''
+
+[[dependencies.letfishlove]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.228,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.letfishlove]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.letfishlove]]
+modId = "kotlinforforge"
+type = "required"
+versionRange = "[5.8,)"
+ordering = "NONE"
+side = "BOTH"
